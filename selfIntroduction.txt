@@ -1,0 +1,5 @@
+
+Good morning. My name is Shekar Reddy. I am from Hyderabad. I completed my graduation in Mechanical Engineering from MVSR Engineering College.For the past 2 years, I have been working as a Front End Developer, gaining hands-on experience with technologies such as HTML, CSS, JavaScript, React, Redux, and Node.js. I have worked on projects involving building responsive websites and developing full-stack applications.
+
+Apart from work, I enjoy spending time on organic farming, attending technical workshops, and traveling.
+I have a passion for solving technical problems and building applications that enhance user experience. I am now looking forward to contributing my skills and growing further in the IT field.
